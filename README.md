@@ -1,19 +1,60 @@
-### 👋 Hi, I’m @pradeep7-prog
+# Hi, I'm Pradeep Kumar Das 👋
 
-- 👀 I’m interested in **Data Analytics, SQL Automation, Power BI, Python for Data Engineering**
-- 🌱 I’m currently learning **SSIS, Azure Data Factory, and Advanced Power BI DAX**
-- 💼 I work with large-scale incentive logic, business rule implementation, and cap validation
-- 💞️ I’m looking to collaborate on **data transformation, validation automation, and dashboard projects**
-- 📫 Reach me at: [LinkedIn](https://www.linkedin.com/in/pradeep7-prog) | pradeep7.prog@gmail.com
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I believe clean SQL is as beautiful as clean UI ✨
+### Data Analyst | Business Intelligence | SQL | Power BI | Python
+
+I am a Data Analyst focused on transforming raw business data into meaningful insights, building scalable reporting solutions, and automating business processes.
+
+I enjoy solving real-world business problems through data analysis, business intelligence, data modelling, and automation.
 
 ---
 
-🔧 Tech Stack  
-`SQL` `Power BI` `Python` `SSIS` `Azure` `Git` `Excel Advanced`  
+## 🛠️ Technical Skills
 
-<!---
-pradeep7-prog/pradeep7-prog is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+| Category | Technologies |
+|---|---|
+| Querying & Databases | SQL Server, MySQL, PostgreSQL, Snowflake |
+| Business Intelligence | Power BI, DAX, Power Query |
+| Programming | Python, Pandas, NumPy |
+| Data Processing | Excel, Advanced Excel, Google Sheets |
+| ETL & Automation | SSIS, Pentaho, Data Pipelines |
+| Other Tools | Git, GitHub, Jupyter Notebook |
+
+## 📊 Areas of Expertise
+
+- Business Intelligence & Dashboard Development
+- Advanced SQL & Data Analysis
+- Data Cleaning & Transformation
+- ETL Pipeline Development
+- Reporting Automation
+- Business Rule & Data Quality Validation
+- KPI Development & Performance Analytics
+- Budget Consumption & Incentive Analytics
+
+## 🚀 Featured Projects
+
+| Project | Technology | Description |
+|---|---|---|
+| Starbucks Sales Analysis | SQL, Power BI | Sales performance and product analysis |
+| Sales Performance Analytics | SQL, Power BI | Business KPIs and revenue insights |
+| Customer Retention Analysis | SQL, Python | Customer behaviour and retention |
+| Reporting Automation | Python, Excel | Automated data processing and reporting |
+| Incentive Analytics | SQL, Python, Power BI | Business rules, validation and budget tracking |
+
+*Additional projects are being developed and will be published here as they are completed.*
+
+## 📈 Currently Learning
+
+- Advanced SQL & Query Optimization
+- Advanced Power BI & DAX
+- Python for Data Analytics
+- ETL & Data Engineering
+- Microsoft Azure & Data Pipelines
+
+## 🤝 Let's Connect
+
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/pradeep-kumar-das-0b05b627b/)
+- GitHub: [@pradeep7-prog](https://github.com/pradeep7-prog)
+
+---
+
+*Turning Data into Insights. Turning Insights into Decisions.*
